@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/assignmentVideoSDK/static/css/main.9fa66aca.css",
+    "main.js": "/assignmentVideoSDK/static/js/main.61cb41d5.js",
+    "index.html": "/assignmentVideoSDK/index.html",
+    "main.9fa66aca.css.map": "/assignmentVideoSDK/static/css/main.9fa66aca.css.map",
+    "main.61cb41d5.js.map": "/assignmentVideoSDK/static/js/main.61cb41d5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9fa66aca.css",
+    "static/js/main.61cb41d5.js"
+  ]
+}
